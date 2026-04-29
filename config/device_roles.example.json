@@ -1,0 +1,55 @@
+{
+  "device_roles": {
+    "kinesis:97100106": "Mirror pack (M1/M2)",
+    "kinesis:27252035": "Detector focus stage",
+    "kinesis:27252091": "Detector centering stage",
+    "kinesis:27265651": "Detector offset stage",
+    "elliptec:COM7:0": "IRIS",
+    "elliptec:COM7:1": "DIA1",
+    "elliptec:COM7:2": "DIA2",
+    "elliptec:COM7:3": "DIA3",
+    "camera:24484": "CAM1",
+    "camera:SECOND_CAMERA_SERIAL": "CAM2"
+  },
+  "device_locations": {
+    "kinesis:97100106": "Upstream mirror pack",
+    "kinesis:27252035": "Detector seat",
+    "kinesis:27252091": "Detector seat",
+    "kinesis:27265651": "Detector seat",
+    "elliptec:COM7:0": "Between M1 and M2",
+    "elliptec:COM7:1": "Pre-retarder diagnostic branch",
+    "elliptec:COM7:2": "Detector path A diagnostic branch",
+    "elliptec:COM7:3": "Detector path B diagnostic branch",
+    "camera:24484": "Diagnostic camera channel 1",
+    "camera:SECOND_CAMERA_SERIAL": "Diagnostic camera channel 2"
+  },
+  "elliptec_ports": [
+    "COM7"
+  ],
+  "elliptec_roles": {
+    "IRIS": {
+      "port": "COM7",
+      "address": "0",
+      "closed_position": 0.0,
+      "open_position": 5.0
+    },
+    "DIA1": {
+      "port": "COM7",
+      "address": "1",
+      "pass_through_state": "backward",
+      "diagnostic_state": "forward"
+    },
+    "DIA2": {
+      "port": "COM7",
+      "address": "2",
+      "pass_through_state": "backward",
+      "diagnostic_state": "forward"
+    },
+    "DIA3": {
+      "port": "COM7",
+      "address": "3",
+      "pass_through_state": "backward",
+      "diagnostic_state": "forward"
+    }
+  }
+}

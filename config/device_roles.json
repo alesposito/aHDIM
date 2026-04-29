@@ -1,0 +1,189 @@
+{
+  "device_roles": {
+    "kinesis:97100106": "MIRROR1, MIRROR2",
+    "elliptec:COM3:4": "IRIS",
+    "elliptec:COM3:3": "DIA1",
+    "camera:24484": "CAM1",
+    "elliptec:COM3:2": "DIA2",
+    "elliptec:COM3:1": "DIA3",
+    "kinesis:27252035": "SPECTRAL_CENTERING",
+    "kinesis:27252091": "FOCUS",
+    "kinesis:27265651": "RELATIVE_SPECTRAL_CENTERING"
+  },
+  "device_locations": {
+    "kinesis:97100106": "Alignment mirror 2",
+    "elliptec:COM3:4": "ELL IRIS",
+    "elliptec:COM3:3": "ELL diagnostic slider 1",
+    "camera:24484": "CAM1",
+    "elliptec:COM3:2": "ELL diagnostic slider 2",
+    "elliptec:COM3:1": "ELL diagnostic slider 3",
+    "kinesis:27252035": "Spectral centering",
+    "kinesis:27252091": "Focus",
+    "kinesis:27265651": "Relative spectral centering (ch2 vs ch1)"
+  },
+  "elliptec_ports": [
+    "COM3"
+  ],
+  "elliptec_roles": {
+    "IRIS": {
+      "port": "COM3",
+      "address": "4",
+      "closed_position": 0.0,
+      "open_position": 10.5
+    },
+    "DIA1": {
+      "port": "COM3",
+      "address": "3",
+      "pass_through_state": "backward",
+      "diagnostic_state": "forward"
+    },
+    "DIA2": {
+      "port": "COM3",
+      "address": "2",
+      "pass_through_state": "backward",
+      "diagnostic_state": "forward"
+    },
+    "DIA3": {
+      "port": "COM3",
+      "address": "1",
+      "pass_through_state": "backward",
+      "diagnostic_state": "forward"
+    }
+  },
+  "expected_devices": {
+    "alignment_mirror_1": {
+      "label": "Alignment mirror 1",
+      "role": "MIRROR1",
+      "unique_id": "kinesis:97100106",
+      "channels": [
+        1,
+        2
+      ]
+    },
+    "ell_iris": {
+      "label": "ELL IRIS",
+      "role": "IRIS",
+      "unique_id": "elliptec:COM3:4",
+      "channels": []
+    },
+    "alignment_mirror_2": {
+      "label": "Alignment mirror 2",
+      "role": "MIRROR2",
+      "unique_id": "kinesis:97100106",
+      "channels": [
+        3,
+        4
+      ]
+    },
+    "diagnostic_slider_1": {
+      "label": "ELL diagnostic slider 1",
+      "role": "DIA1",
+      "unique_id": "elliptec:COM3:3",
+      "channels": []
+    },
+    "cam1": {
+      "label": "CAM1",
+      "role": "CAM1",
+      "unique_id": "camera:24484",
+      "channels": []
+    },
+    "diagnostic_slider_2": {
+      "label": "ELL diagnostic slider 2",
+      "role": "DIA2",
+      "unique_id": "elliptec:COM3:2",
+      "channels": []
+    },
+    "diagnostic_slider_3": {
+      "label": "ELL diagnostic slider 3",
+      "role": "DIA3",
+      "unique_id": "elliptec:COM3:1",
+      "channels": []
+    },
+    "spectral_centering": {
+      "label": "Spectral centering",
+      "role": "SPECTRAL_CENTERING",
+      "unique_id": "kinesis:27252035",
+      "channels": []
+    },
+    "focus": {
+      "label": "Focus",
+      "role": "FOCUS",
+      "unique_id": "kinesis:27252091",
+      "channels": []
+    },
+    "relative_spectral_centering": {
+      "label": "Relative spectral centering (ch2 vs ch1)",
+      "role": "RELATIVE_SPECTRAL_CENTERING",
+      "unique_id": "kinesis:27265651",
+      "channels": []
+    }
+  },
+  "logical_roles": {
+    "MIRROR1": {
+      "unique_id": "kinesis:97100106",
+      "family": "kim",
+      "channels": [
+        1,
+        2
+      ],
+      "label": "Alignment mirror 1"
+    },
+    "IRIS": {
+      "unique_id": "elliptec:COM3:4",
+      "family": "elliptec",
+      "channels": [],
+      "label": "ELL IRIS"
+    },
+    "MIRROR2": {
+      "unique_id": "kinesis:97100106",
+      "family": "kim",
+      "channels": [
+        3,
+        4
+      ],
+      "label": "Alignment mirror 2"
+    },
+    "DIA1": {
+      "unique_id": "elliptec:COM3:3",
+      "family": "elliptec",
+      "channels": [],
+      "label": "ELL diagnostic slider 1"
+    },
+    "CAM1": {
+      "unique_id": "camera:24484",
+      "family": "camera",
+      "channels": [],
+      "label": "CAM1"
+    },
+    "DIA2": {
+      "unique_id": "elliptec:COM3:2",
+      "family": "elliptec",
+      "channels": [],
+      "label": "ELL diagnostic slider 2"
+    },
+    "DIA3": {
+      "unique_id": "elliptec:COM3:1",
+      "family": "elliptec",
+      "channels": [],
+      "label": "ELL diagnostic slider 3"
+    },
+    "SPECTRAL_CENTERING": {
+      "unique_id": "kinesis:27252035",
+      "family": "kdc",
+      "channels": [],
+      "label": "Spectral centering"
+    },
+    "FOCUS": {
+      "unique_id": "kinesis:27252091",
+      "family": "kdc",
+      "channels": [],
+      "label": "Focus"
+    },
+    "RELATIVE_SPECTRAL_CENTERING": {
+      "unique_id": "kinesis:27265651",
+      "family": "kdc",
+      "channels": [],
+      "label": "Relative spectral centering (ch2 vs ch1)"
+    }
+  }
+}
